@@ -1,12 +1,13 @@
 # Socium
 
-**Reliable AI-driven development — by engineering the channel, not waiting for a better model.**
+**Software is a partnership now. Engineer the ground it runs on.**
 
-Most LLM failures in real engineering work aren't capability failures. They're *channel*
-failures: the right context never reaches the model, a vague spec lets it drift, an
-unverified output slips through. Swapping models doesn't fix a missing spec.
+Real engineering work with an LLM isn't a handoff to a tool — it's a partnership: you hold
+intent and judgment, the AI executes at speed. But a partnership only works on shared,
+reliable common ground, and that's where AI work actually breaks down — context that never
+arrives, a vague spec, an unverified result.
 
-**Channel engineering** is the discipline that does — treating the context window as a
+**Channel engineering** is the discipline that fixes it — treating the context window as a
 finite, lossy communication channel and engineering it like one: deterministic memory,
 non-gameable validation gates, and context assembled for the work at hand. Socium is the
 substrate that runs that loop for you, so reliability is the default instead of a feat of
@@ -23,6 +24,7 @@ discipline.
 
 ### What we believe
 
+- Working with an LLM is a partnership, not a handoff — and partnerships need shared ground.
 - Reliability is a channel problem, not a model lottery.
 - Durable memory should be deterministic — it can omit, never invent.
 - A validation gate the model can read is a rubric, not a gate.
