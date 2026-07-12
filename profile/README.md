@@ -20,7 +20,7 @@ discipline.
 - **[channel-engineering](https://github.com/socium-build/channel-engineering)** — a
   practitioner's field guide: controls, falsifiable done-tests, and runnable starter kits you
   can apply this week. *(the how)*
-- **socium.build** — the product. *(coming soon)*
+- **[socium.build](https://socium.build)** — the product.
 
 ### What we believe
 
